@@ -466,7 +466,7 @@ export default function OrderBookPage() {
                 required
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
-                placeholder="e.g. Austin Okechukwu"
+                placeholder="e.g. Chinedu Adeyemi Musa Steve"
                 className="w-full px-4 py-3 rounded-md border border-black/20 dark:border-white/20 bg-transparent text-base focus:border-[#c4572a] outline-none transition-colors"
               />
             </div>
@@ -480,7 +480,7 @@ export default function OrderBookPage() {
                 required
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
-                placeholder="e.g. 08137862124"
+                placeholder="e.g. 0803 000 0000"
                 className="w-full px-4 py-3 rounded-md border border-black/20 dark:border-white/20 bg-transparent text-base focus:border-[#c4572a] outline-none transition-colors"
               />
             </div>
