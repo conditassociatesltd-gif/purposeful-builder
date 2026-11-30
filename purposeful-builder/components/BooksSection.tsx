@@ -67,7 +67,7 @@ export default function BooksSection() {
                 />
               </div>
               <div className="inline-block px-3 py-1 text-[10px] tracking-[0.2em] uppercase font-bold mb-4 sm:mb-6 text-white" style={{ background: "var(--rust)" }}>
-                Launch: 29 November 2026
+                Now Available
               </div>
               <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl mb-3 sm:mb-4 group-hover:text-[#c4572a] transition-colors">The Boy and Addictions</h3>
               <p className="opacity-75 leading-relaxed mb-6 sm:mb-8 text-sm sm:text-base">

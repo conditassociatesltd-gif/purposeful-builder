@@ -71,9 +71,8 @@ export const metadata: Metadata = {
     shortcut: "/logo.png",
     apple: "/logo.png",
   },
-  alternates: {
-    canonical: BASE_URL,
-  },
+  // NOTE: no site-wide canonical here. A canonical set in the root layout is inherited by every page that
+  // does not set its own, which tells Google those pages are copies of the home page.
   robots: {
     index: true,
     follow: true,
@@ -89,23 +88,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${lora.variable}`} suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              try {
-                const saved = localStorage.getItem('theme');
-                if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-                  document.documentElement.classList.add('dark');
-                } else {
-                  document.documentElement.classList.remove('dark');
-                }
-              } catch (_) {}
-            `,
-          }}
-        />
-      </head>
+    <html lang="en" className={`${inter.variable} ${lora.variable}`}>
       <body className="font-sans antialiased">
         {children}
         <ChatWidget />

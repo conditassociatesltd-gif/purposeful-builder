@@ -72,13 +72,16 @@ export const NIGERIAN_STATES = [
 ] as const;
 
 /**
- * Get current pricing based on current time or specified date.
- * Switches automatically on 29 November 2026 00:00 Africa/Lagos time.
+ * Current price of the book.
+ * The prelaunch period ended on 29 November 2026, so the standard price (launchPrice) now applies to
+ * everyone, whatever date or clock their phone shows. To run a prelaunch promotion again in the future,
+ * change PRELAUNCH_ENDED to false and set a new launchDateIso above.
  */
+const PRELAUNCH_ENDED = true;
 export function getCurrentPriceInfo(currentDate?: Date) {
   const now = currentDate || new Date();
   const launchDate = new Date(BOOK_CONFIG.pricing.launchDateIso);
-  const isPrelaunch = now.getTime() < launchDate.getTime();
+  const isPrelaunch = PRELAUNCH_ENDED ? false : now.getTime() < launchDate.getTime();
   
   const unitPrice = isPrelaunch
     ? BOOK_CONFIG.pricing.prelaunchPrice

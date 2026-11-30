@@ -16,6 +16,13 @@ const portfolio = [
   { title: "Boy Child Mentorship", text: "Teaching boys identity, discipline, responsibility, and safe masculinity." },
 ];
 
+export const metadata = {
+  title: { absolute: "Austin Okechukwu | Author of The Boy and Addictions" },
+  description:
+    "Essays, mentorship and the book The Boy and Addictions: an honest guide to freedom from pornography and addiction for boys and men, by Austin Okechukwu.",
+  alternates: { canonical: "https://austinokechukwu.com" },
+};
+
 export default function HomePage() {
   const allEssays = getAllEssays();
   const featuredEssay =
