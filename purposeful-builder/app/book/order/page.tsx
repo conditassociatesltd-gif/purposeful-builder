@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, Clock, AlertCircle, ShieldCheck, Heart, User, Send, Copy, Check, Loader2, CreditCard } from "lucide-react";
+import { ArrowLeft, Clock, AlertCircle, ShieldCheck, Heart, User, Send, Copy, Check, Loader2, CreditCard, BookOpen, ExternalLink } from "lucide-react";
 import { BOOK_CONFIG, NIGERIAN_STATES, getCurrentPriceInfo } from "@/lib/book-config";
 
 export default function OrderBookPage() {
@@ -366,6 +366,30 @@ export default function OrderBookPage() {
         <p className="text-sm sm:text-base opacity-75 leading-relaxed font-serif">
           By <strong>Awoke Okechukwu Austin</strong>. Secure your copies directly from the author.
         </p>
+      </div>
+
+      {/* Ebook Option via Selar */}
+      <div className="mb-8 p-5 sm:p-6 rounded-xl bg-[#faf5f0] dark:bg-[#1e1712] border border-[#e5d5c5] dark:border-[#3d2e22] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-start gap-3.5">
+          <div className="p-2.5 rounded-lg bg-[#c4572a]/10 text-[#c4572a] shrink-0">
+            <BookOpen size={20} />
+          </div>
+          <div>
+            <h2 className="font-serif text-lg sm:text-xl font-bold mb-0.5">Prefer the Ebook?</h2>
+            <p className="text-xs sm:text-sm opacity-75 leading-relaxed">
+              Get instant digital access and read anywhere by purchasing the ebook on Selar.
+            </p>
+          </div>
+        </div>
+        <a
+          href={BOOK_CONFIG.selarEbookUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md font-bold uppercase tracking-[0.15em] text-xs text-white transition-all shadow-sm hover:opacity-90 shrink-0"
+          style={{ background: "var(--rust)" }}
+        >
+          Buy Ebook on Selar <ExternalLink size={14} />
+        </a>
       </div>
 
       {/* Top Error Alert */}

@@ -8,6 +8,7 @@
 export const BOOK_CONFIG = {
   title: "The Boy and Addictions",
   author: "Awoke Okechukwu Austin",
+  selarEbookUrl: "https://selar.com/the-boy-and-addictions",
   
   // Pricing in NGN (Nigerian Naira)
   pricing: {

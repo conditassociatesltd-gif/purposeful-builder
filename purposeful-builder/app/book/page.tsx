@@ -113,7 +113,15 @@ export default function BookPage() {
                 >
                   Order the Book
                 </Link>
-                <p className="text-[11px] opacity-60 mt-3">Personal copies & School Outreach Program</p>
+                <a
+                  href={BOOK_CONFIG.selarEbookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 block w-full py-3.5 text-xs tracking-[0.2em] uppercase font-bold border border-[#c4572a] text-[#c4572a] hover:bg-[#c4572a] hover:text-white transition-colors rounded-sm"
+                >
+                  Buy Ebook on Selar
+                </a>
+                <p className="text-[11px] opacity-60 mt-3">Personal copies, Ebook & School Outreach Program</p>
               </div>
             </div>
           </div>
